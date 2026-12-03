@@ -5,9 +5,11 @@ const buttons = [document.getElementById("left"), document.getElementById("right
 
 const [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
 
-function showStatus(angle) {
+function showStatus(angle, mode) {
   statusEl.classList.remove("error");
-  statusEl.textContent = angle === 0 ? "Page is upright" : `Rotated ${angle}°`;
+  if (angle === 0) statusEl.textContent = "Page is upright";
+  else if (mode === "video") statusEl.textContent = `Video rotated ${angle}° · scroll for next`;
+  else statusEl.textContent = `Rotated ${angle}°`;
 }
 
 function showError(message) {
@@ -18,18 +20,20 @@ function showError(message) {
 
 async function rotate(delta) {
   const angle = ((await getAngle(tab.id)) + delta + 360) % 360;
+  let mode;
   try {
-    await chrome.scripting.executeScript({
+    const [result] = await chrome.scripting.executeScript({
       target: { tabId: tab.id },
       func: applyRotation,
       args: [angle, true],
     });
+    mode = result?.result;
   } catch {
     showError("Chrome doesn't allow rotating this page.");
     return;
   }
   await setAngle(tab.id, angle);
-  showStatus(angle);
+  showStatus(angle, mode);
 }
 
 document.getElementById("left").addEventListener("click", () => rotate(-90));
