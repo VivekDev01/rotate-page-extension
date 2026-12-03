@@ -10,7 +10,7 @@ Rotate Page does not collect, store, sell or share any personal data.
 - **Page access only when you ask.** The extension can change a page only after you click its icon in that tab (Chrome's `activeTab` permission).
 - **No analytics, ads or tracking.**
 
-The source code is public, so anyone can check this.
+The [source code](https://github.com/VivekDev01/rotate-page-extension) is public, so anyone can check this.
 
 ## Changes
 
@@ -18,4 +18,4 @@ If this policy changes, the new version will be published in this file with a ne
 
 ## Contact
 
-Questions? Open an issue on the project's GitHub repository.
+Questions? [Open an issue](https://github.com/VivekDev01/rotate-page-extension/issues) on GitHub.

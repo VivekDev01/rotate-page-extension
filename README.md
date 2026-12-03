@@ -27,9 +27,9 @@ Coming soon.
 
 ### From source (works today)
 
-1. Download this repository: click **Code → Download ZIP** on GitHub and unzip it, or run:
+1. Download this repository: click **Code → Download ZIP** on [GitHub](https://github.com/VivekDev01/rotate-page-extension) and unzip it, or run:
    ```bash
-   git clone https://github.com/<your-username>/rotate-page-extension.git
+   git clone https://github.com/VivekDev01/rotate-page-extension.git
    ```
 2. Open your browser's extensions page:
    - Chrome: `chrome://extensions`
@@ -103,7 +103,7 @@ This writes `dist/rotate-page-<version>.zip` with only the files the extension n
 
 ## Contributing
 
-Bug reports and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+Bug reports and pull requests are welcome: [open an issue](https://github.com/VivekDev01/rotate-page-extension/issues). See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

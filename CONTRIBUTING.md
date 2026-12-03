@@ -4,7 +4,7 @@ Thanks for helping improve Rotate Page.
 
 ## Reporting a bug
 
-Open an issue and include:
+[Open an issue](https://github.com/VivekDev01/rotate-page-extension/issues) and include:
 
 - the page URL (or the kind of site, if it's private)
 - your browser and version (Chrome, Brave, Edge…)
